@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&display=swap');
+@import "tailwindcss";
+
+.overlay{
+    top: 0%;
+    background-image: url('./assets/images/Home/homebg1.png');
+    background-size:cover;
+    background-position: 0%;
+}
+.home{
+    background-image: url('./assets/images/Home/homebg2.jpg');
+    background-size: cover;
+    background-position: 0%;
+}
+
+.img1-div{
+    background-image: url('./assets/images/Footer_imgs/diverse-cultural-fashion-portrait.jpg');
+    background-size: cover;
+    background-position: center;
+}
+.img2-div{
+    background-image: url('./assets/images/Footer/footer5.jpg');
+    background-size: cover;
+    background-position: 10%;
+}
+
+.font1{
+    font-family:"Lato", sans-serif;
+    text-transform:uppercase;
+}
+.font1-600{
+    font-family:"Lato", sans-serif;
+    font-weight: 600;
+}
+.font2{
+    font-family: "Arimo", sans-serif;
+    
+}
